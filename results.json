@@ -1,0 +1,31 @@
+[
+  {
+    "state": "approved",
+    "hash": "f243a006ddfd"
+  },
+  {
+    "state": "crashed_after_commit",
+    "message": "Simulated worker crash after ledger commit",
+    "ledger_rows": 1
+  },
+  {
+    "state": "resumed",
+    "reply": {
+      "result": {
+        "status": "SIMULATED_ONLY",
+        "receipt_id": "8947f355d711",
+        "amount_cents": 1200
+      },
+      "replayed": true
+    },
+    "ledger_rows": 1
+  },
+  {
+    "state": "changed_action_blocked",
+    "message": "Approval no longer matches exact action"
+  },
+  {
+    "state": "complete",
+    "ledger_rows": 1
+  }
+]
